@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rich Queen - Freedom Funnels & AI Business Automation</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        amber: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        luxury: {
+                            black: '#080706',
+                            card: '#12100e',
+                            cardLight: '#1d1916',
+                            gold: '#dfba8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Premium Ambient Glow Effects */
+        .glow-gold {
+            box-shadow: 0 0 50px -10px rgba(245, 158, 11, 0.2);
+        }
+        .glow-border {
+            border-color: rgba(245, 158, 11, 0.25);
+            box-shadow: 0 0 30px -5px rgba(245, 158, 11, 0.15);
+        }
+        .glow-text {
+            text-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+        }
+        
+        /* Typing Cursor Animation */
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .cursor-blink::after {
+            content: '|';
+            animation: blink 0.8s infinite;
+            color: #f59e0b;
+        }
+
+        /* Custom Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #080706;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d97706;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-luxury-black text-neutral-100 font-sans antialiased selection:bg-amber-500 selection:text-black overflow-x-hidden">
+
+    <!-- Ambient Spotlight glow behind layout -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[1000px] pointer-events-none overflow-hidden z-0">
+        <!-- Top Right Spotlight behind model -->
+        <div class="absolute top-[200px] right-[-100px] w-[600px] h-[600px] rounded-full bg-gradient-to-br from-amber-600/20 to-transparent blur-[120px]"></div>
+        <!-- Top Left Spotlight for balance -->
+        <div class="absolute top-[-100px] left-[-200px] w-[500px] h-[500px] rounded-full bg-gradient-to-br from-amber-800/10 to-transparent blur-[100px]"></div>
+    </div>
+
+    <!-- NAVIGATION HEADER -->
+    <nav class="sticky top-0 z-40 bg-luxury-black/80 backdrop-blur-md border-b border-white/5 py-4 px-6 transition-all">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <span class="font-serif text-lg tracking-[0.25em] font-bold uppercase text-white">RICH <span class="text-amber-500 font-light italic">QUEEN</span></span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 text-xs font-medium tracking-widest text-neutral-400 uppercase">
+                <a href="#" class="text-white hover:text-amber-500 transition-colors">Home</a>
+                <a href="#pillars" class="hover:text-amber-500 transition-colors">Program</a>
+                <a href="#stats" class="hover:text-amber-500 transition-colors">Results</a>
+                <a href="#ai-tools" class="hover:text-amber-500 transition-colors">AI Tools</a>
+                <a href="#calculator" class="hover:text-amber-500 transition-colors">Calculator</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleModal('apply-modal')" class="bg-gradient-to-r from-amber-600 to-amber-500 text-black font-extrabold text-xs px-6 py-2.5 rounded-full hover:shadow-lg hover:shadow-amber-500/20 transition-all transform active:scale-95 uppercase tracking-wider">
+                    Apply Now
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO FOLD -->
+    <header class="relative z-10 max-w-6xl mx-auto px-6 pt-12 lg:pt-20 pb-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Column: Copywriting and Call-to-Actions -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                    <span class="text-[9px] font-bold tracking-widest text-amber-500 uppercase">FREEDOM FUNNELS BY RICH QUEEN</span>
+                </div>
+                
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-serif font-light tracking-tight leading-[1.05] text-white">
+                    Build an <br>
+                    <span class="font-normal italic text-luxury-gold">Automated</span> Business <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 font-normal">That Sells 24/7</span>
+                </h1>
+                
+                <p class="text-sm text-neutral-400 max-w-lg leading-relaxed font-light">
+                    An exclusive acceleration program for female entrepreneurs seeking automated sales systems, consistent recurring revenue, and true financial freedom without operational burnout.
+                </p>
+
+                <!-- Core CTAs -->
+                <div class="flex flex-wrap items-center gap-4 pt-4">
+                    <button onclick="toggleModal('apply-modal')" class="bg-amber-500 hover:bg-amber-600 text-black font-extrabold text-xs px-8 py-4 rounded-full shadow-lg hover:shadow-amber-500/30 transition-all transform active:scale-95 uppercase tracking-wider">
+                        Apply Now
+                    </button>
+                    <button onclick="toggleModal('video-modal')" class="border border-white/10 hover:border-amber-500/30 bg-white/5 hover:bg-amber-500/10 px-6 py-4 rounded-full text-xs font-bold tracking-wider flex items-center gap-3 transition-all">
+                        <span>Watch Intro Video</span>
+                        <div class="w-6 h-6 rounded-full bg-amber-500/20 flex items-center justify-center">
+                            <svg class="w-3.5 h-3.5 fill-current text-amber-500" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Featured In Authority Block -->
+                <div class="pt-8 space-y-3">
+                    <p class="text-[9px] font-bold tracking-widest text-neutral-500 uppercase">FEATURED IN:</p>
+                    <div class="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-bold text-neutral-600">
+                        <span class="font-serif italic hover:text-neutral-400 transition-colors">Forbes</span>
+                        <span class="hover:text-neutral-400 transition-colors font-sans">Entrepreneur</span>
+                        <span class="font-serif hover:text-neutral-400 transition-colors">Inc.</span>
+                        <span class="hover:text-neutral-400 transition-colors">HUFFPOST</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Premium Silhouette Graphic & Live Floating Cards -->
+            <div class="lg:col-span-5 relative flex justify-center lg:justify-end">
+                
+                <!-- Artistic Silhouette Frame -->
+                <div class="relative w-full max-w-[340px] aspect-[4/5] rounded-[2.5rem] overflow-hidden bg-gradient-to-b from-neutral-800 to-luxury-black border border-white/10 glow-gold">
+                    <div class="absolute inset-0 bg-gradient-to-t from-luxury-black via-transparent to-transparent z-10"></div>
+                    
+                    <!-- SVG Model Face & Futuristic Glowing Glasses -->
+                    <div class="absolute inset-0 flex items-center justify-center bg-zinc-950">
+                        <svg class="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#b45309" stop-opacity="0.3" />
+                                    <stop offset="100%" stop-color="#000000" stop-opacity="0.9" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100" height="100" fill="url(#goldGrad)" />
+                        </svg>
+                        
+                        <!-- High-End Model Representation Silhouette -->
+                        <div class="relative w-full h-full flex items-center justify-center">
+                            <!-- Neon Glasses Back-glow -->
+                            <div class="absolute top-[35%] w-[180px] h-[45px] bg-gradient-to-r from-amber-500 to-orange-600 rounded-full blur-md opacity-75"></div>
+                            <div class="absolute top-[35%] w-[170px] h-[35px] border-2 border-white rounded-full flex items-center justify-between px-6 z-20">
+                                <div class="w-2 h-2 rounded-full bg-white animate-ping"></div>
+                                <div class="w-16 h-0.5 bg-white/50"></div>
+                                <div class="w-2 h-2 rounded-full bg-white animate-ping"></div>
+                            </div>
+                            
+                            <!-- Overlay quote decoration -->
+                            <div class="absolute bottom-10 left-6 text-left z-20 space-y-1">
+                                <p class="text-[9px] font-bold tracking-[0.2em] text-amber-500">SYSTEM STABLE</p>
+                                <p class="text-xs font-serif italic text-neutral-300">"Build automated, sleep peaceful."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Card 1: Revenue (Top Right) -->
+                <div class="absolute -top-6 -right-4 sm:right-[-20px] bg-luxury-card/95 backdrop-blur-md border border-white/10 rounded-2xl p-4 w-52 shadow-2xl z-20 transition-all hover:scale-105">
+                    <span class="text-[9px] text-neutral-500 font-bold uppercase block tracking-wider">Your Business Status</span>
+                    <div class="flex items-center gap-1.5 mt-0.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span class="text-xs font-bold text-neutral-200 uppercase tracking-widest">RUNNING 24/7</span>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <span class="text-[9px] text-neutral-400 font-medium block">Monthly Live Income</span>
+                        <div class="flex items-baseline gap-1.5">
+                            <span id="live-income" class="text-xl font-bold font-serif text-white">$128,746</span>
+                            <span class="text-[9px] text-emerald-500 font-bold animate-bounce">+28%</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Line Chart Canvas representation -->
+                    <div class="w-full h-8 mt-2 overflow-hidden">
+                        <svg class="w-full h-full text-amber-500" viewBox="0 0 100 30" fill="none">
+                            <path d="M0,25 Q15,5 30,18 T60,8 T90,20 T100,2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Floating Card 2: Customers (Bottom Left) -->
+                <div class="absolute -bottom-6 -left-4 sm:left-[-20px] bg-luxury-card/95 backdrop-blur-md border border-white/10 rounded-2xl p-4 w-52 shadow-2xl z-20 transition-all hover:scale-105">
+                    <span class="text-[9px] text-neutral-500 font-bold uppercase block">New Premium Leads</span>
+                    <div class="flex items-baseline gap-1.5 mt-1">
+                        <span class="text-2xl font-bold font-serif text-amber-500">1,286</span>
+                        <span class="text-[9px] text-emerald-500 font-bold">+37%</span>
+                    </div>
+                    
+                    <!-- Avatar Stack -->
+                    <div class="flex items-center -space-x-2 mt-3">
+                        <div class="w-6 h-6 rounded-full bg-neutral-800 border-2 border-luxury-card flex items-center justify-center text-[10px]">👩</div>
+                        <div class="w-6 h-6 rounded-full bg-neutral-700 border-2 border-luxury-card flex items-center justify-center text-[10px]">👩‍💼</div>
+                        <div class="w-6 h-6 rounded-full bg-neutral-600 border-2 border-luxury-card flex items-center justify-center text-[10px]">👑</div>
+                        <div class="w-6 h-6 rounded-full bg-amber-600 text-black text-[8px] font-bold border-2 border-luxury-card flex items-center justify-center">
+                            +123
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 2: BULLET HIGHLIGHTS -->
+    <section class="relative z-10 border-y border-white/5 bg-luxury-card/50 py-10">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-all">
+                <span class="text-amber-500 text-2xl font-light">✦</span>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Proven Funnel Systems</h4>
+                    <p class="text-xs text-neutral-400 mt-1 leading-relaxed">Autopilot conversion paths that seamlessly filter and capture your ideal leads.</p>
+                </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-all">
+                <span class="text-amber-500 text-2xl font-light">✦</span>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">High-Converting Copy</h4>
+                    <p class="text-xs text-neutral-400 mt-1 leading-relaxed">Elite, high-end copywriting that sells effortlessly without feeling pushy.</p>
+                </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-all">
+                <span class="text-amber-500 text-2xl font-light">✦</span>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Profitable Paid Ads</h4>
+                    <p class="text-xs text-neutral-400 mt-1 leading-relaxed">Smart, scalable advertising campaigns engineered for high conversion rates.</p>
+                </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl hover:bg-white/5 transition-all">
+                <span class="text-amber-500 text-2xl font-light">✦</span>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">AI-Powered Automation</h4>
+                    <p class="text-xs text-neutral-400 mt-1 leading-relaxed">Integrated artificial intelligence networks that maintain your sales flow 24/7.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 3: CORE METRICS -->
+    <section id="stats" class="relative z-10 max-w-6xl mx-auto px-6 py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Outcome Heading -->
+            <div class="lg:col-span-6 space-y-6">
+                <div class="inline-block text-[10px] font-bold tracking-[0.2em] text-amber-500 uppercase">THE OUTCOME</div>
+                <h2 class="text-4xl sm:text-5xl font-serif font-light tracking-tight leading-tight text-white">
+                    The <span class="text-amber-500 italic font-normal">Freedom</span> You Deserve. <br>The <span class="italic font-normal">Income</span> You've Earned.
+                </h2>
+                <p class="text-sm text-neutral-400 leading-relaxed font-light">
+                    The Freedom Funnel system is specifically architected to liberate you from day-to-day operations, bringing your business to pure automation so your time is truly yours again.
+                </p>
+            </div>
+
+            <!-- Metrics Statistics Grid -->
+            <div class="lg:col-span-6 grid grid-cols-2 gap-8 sm:gap-12">
+                <div class="border-l-2 border-amber-500/30 pl-6 py-2 hover:border-amber-500 transition-all">
+                    <span class="text-4xl sm:text-5xl font-serif font-semibold text-amber-500">12K+</span>
+                    <p class="text-[10px] text-neutral-400 font-bold uppercase tracking-widest mt-2">GLOBAL MEMBERS</p>
+                </div>
+
+                <div class="border-l-2 border-amber-500/30 pl-6 py-2 hover:border-amber-500 transition-all">
+                    <span class="text-4xl sm:text-5xl font-serif font-semibold text-white">$100M+</span>
+                    <p class="text-[10px] text-neutral-400 font-bold uppercase tracking-widest mt-2">REVENUE GENERATED</p>
+                </div>
+
+                <div class="border-l-2 border-amber-500/30 pl-6 py-2 hover:border-amber-500 transition-all">
+                    <span class="text-4xl sm:text-5xl font-serif font-semibold text-white">98%</span>
+                    <p class="text-[10px] text-neutral-400 font-bold uppercase tracking-widest mt-2">SATISFACTION RATE</p>
+                </div>
+
+                <div class="border-l-2 border-amber-500/30 pl-6 py-2 hover:border-amber-500 transition-all">
+                    <span class="text-4xl sm:text-5xl font-serif font-semibold text-white">24/7</span>
+                    <p class="text-[10px] text-neutral-400 font-bold uppercase tracking-widest mt-2">ACTIVE SALES</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 4: THE THREE PILLARS -->
+    <section id="pillars" class="relative z-10 max-w-6xl mx-auto px-6 py-12">
+        <div class="space-y-12">
+            
+            <div class="max-w-md">
+                <p class="text-[10px] font-bold tracking-[0.2em] text-amber-500 uppercase">THE METHODOLOGY</p>
+                <h3 class="text-3xl sm:text-4xl font-serif font-light leading-tight mt-2 text-white">
+                    Three Pillars.<br>One Automated Business.
+                </h3>
+            </div>
+
+            <!-- Three Pillars Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Pillar 1 -->
+                <div class="bg-luxury-card hover:bg-neutral-900 border border-white/5 rounded-[2rem] p-8 space-y-6 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs font-bold tracking-wider text-neutral-500">PILLAR 01</span>
+                        <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-amber-500">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="text-xl font-medium tracking-wide text-white">The High-Tier Funnel</h4>
+                        <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                            High-end automated funnel architectures that precisely transition cold traffic into loyal high-ticket buyers without exhausting manual engagement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 - Active Highlight Card with Amber Glow -->
+                <div class="bg-gradient-to-b from-amber-950/40 to-luxury-card border border-amber-500/30 rounded-[2rem] p-8 space-y-6 glow-border transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs font-bold tracking-wider text-amber-500">PILLAR 02</span>
+                        <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="text-xl font-medium tracking-wide text-amber-500">Magnetic Copywriting</h4>
+                        <p class="text-xs text-neutral-200 leading-relaxed font-light">
+                            Exclusive psychological copywriting formulas designed to tap into your premium clients' desires, creating high-level urgency without feeling coercive.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-luxury-card hover:bg-neutral-900 border border-white/5 rounded-[2rem] p-8 space-y-6 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs font-bold tracking-wider text-neutral-500">PILLAR 03</span>
+                        <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-amber-500">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="text-xl font-medium tracking-wide text-white">Scalable Luxury Ads</h4>
+                        <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                            Scalable paid acquisition campaigns targeted directly at high-net-worth audiences to ensure a continuous and daily stream of fresh premium leads.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: INTERACTIVE LEANNE AI OS -->
+    <section id="ai-tools" class="relative z-10 max-w-6xl mx-auto px-6 py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Side: Simulator Console Panel -->
+            <div class="lg:col-span-6 flex justify-center relative">
+                <div class="absolute w-80 h-80 bg-amber-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+                
+                <!-- Terminal AI Mockup -->
+                <div class="w-full max-w-[460px] bg-luxury-card rounded-[2.5rem] border border-white/10 p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-6">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500/60"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500/60"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-500/60"></span>
+                        </div>
+                        <span class="text-[10px] font-bold tracking-widest text-neutral-500 uppercase">LEANNE AI OS v2.0</span>
+                    </div>
+
+                    <!-- Status Indicator -->
+                    <div class="bg-amber-500/10 border border-amber-500/20 inline-flex items-center gap-2 rounded-full px-3 py-1 text-[9px] font-bold text-amber-500">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-ping"></span>
+                        <span>AI Engine Online</span>
+                    </div>
+
+                    <!-- Prompt Generator Selections -->
+                    <div class="mt-6 space-y-4">
+                        <p class="text-[11px] text-neutral-400 font-semibold uppercase tracking-wider">Select AI Action to Launch Simulation:</p>
+                        
+                        <div class="grid grid-cols-2 gap-2">
+                            <button onclick="simulateAI('sales-page')" class="ai-btn bg-white/5 hover:bg-amber-500/10 border border-white/5 hover:border-amber-500/30 rounded-xl p-3 text-left text-xs transition-all active:scale-95">
+                                📄 Sales Hook
+                            </button>
+                            <button onclick="simulateAI('email-sequence')" class="ai-btn bg-white/5 hover:bg-amber-500/10 border border-white/5 hover:border-amber-500/30 rounded-xl p-3 text-left text-xs transition-all active:scale-95">
+                                ✉️ Email Sequence
+                            </button>
+                            <button onclick="simulateAI('funnel-blueprint')" class="ai-btn bg-white/5 hover:bg-amber-500/10 border border-white/5 hover:border-amber-500/30 rounded-xl p-3 text-left text-xs transition-all active:scale-95">
+                                🕸️ Funnel Blueprint
+                            </button>
+                            <button onclick="simulateAI('ad-copy')" class="ai-btn bg-white/5 hover:bg-amber-500/10 border border-white/5 hover:border-amber-500/30 rounded-xl p-3 text-left text-xs transition-all active:scale-95">
+                                ✍️ Luxury Ad Copy
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Terminal Output Box -->
+                    <div class="mt-6 bg-[#0c0a09] border border-white/5 rounded-2xl p-4 min-h-[160px] flex flex-col justify-between relative">
+                        <div class="absolute top-2 right-3 text-[8px] text-neutral-600 font-bold uppercase tracking-widest">LIVE GENERATION</div>
+                        <div class="text-[11px] font-mono text-neutral-400 leading-relaxed text-left" id="terminal-text">
+                            Click any button above to direct Leanne AI to draft your exclusive, high-ticket copy strategy...
+                        </div>
+                        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between text-[10px] text-neutral-500">
+                            <span>Tokens: <strong class="text-amber-500" id="token-count">0</strong></span>
+                            <span class="text-[9px] uppercase tracking-wider text-emerald-500 font-bold" id="ai-status">WAITING_COMMAND</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Technology Details -->
+            <div class="lg:col-span-6 space-y-6">
+                <p class="text-[10px] font-bold tracking-[0.2em] text-amber-500 uppercase">TECHNOLOGY ENABLER</p>
+                <h3 class="text-4xl sm:text-5xl font-serif font-light leading-tight text-white">
+                    Leanne AI: Your <br>24/7 Digital Architect
+                </h3>
+                <p class="text-sm text-neutral-400 leading-relaxed font-light">
+                    An exclusive blend of enterprise-grade artificial intelligence and Rich Queen's premium copy frameworks. Leanne AI automates and drafts all high-performance sales copy and campaign pipelines in mere seconds.
+                </p>
+                
+                <div class="pt-2 flex flex-wrap gap-4">
+                    <button onclick="toggleModal('apply-modal')" class="bg-amber-500 hover:bg-amber-600 text-black font-extrabold text-xs px-6 py-3.5 rounded-full shadow-md transition-all active:scale-95">
+                        Get Access Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 6: THE REVENUE CALCULATOR -->
+    <section id="calculator" class="relative z-10 max-w-4xl mx-auto px-6 py-16 bg-luxury-card border border-white/5 rounded-[2.5rem] glow-gold my-10">
+        <div class="text-center space-y-4 max-w-xl mx-auto">
+            <span class="text-[10px] font-bold tracking-[0.2em] text-amber-500 uppercase">REVENUE CALCULATOR</span>
+            <h3 class="text-3xl font-serif font-light text-white">Calculate Your Automated Revenue Projection</h3>
+            <p class="text-xs text-neutral-400">
+                Drag the sliders below to project your estimated monthly net revenue using our automated framework.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mt-12">
+            
+            <!-- Slider Controls Side -->
+            <div class="md:col-span-7 space-y-8">
+                <!-- Slider 1: Monthly Traffic -->
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-xs">
+                        <span class="text-neutral-400">Estimated Monthly Visitors:</span>
+                        <span class="font-bold text-amber-500 text-sm" id="traffic-value">5,000 Clicks</span>
+                    </div>
+                    <input type="range" min="1000" max="50000" step="1000" value="5000" oninput="updateCalculator()" class="w-full h-1 bg-neutral-800 rounded-lg appearance-none cursor-pointer accent-amber-500" id="traffic-slider">
+                </div>
+
+                <!-- Slider 2: Conversion Rate -->
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-xs">
+                        <span class="text-neutral-400">Premium Conversion Rate (Avg):</span>
+                        <span class="font-bold text-amber-500 text-sm" id="conversion-value">2%</span>
+                    </div>
+                    <input type="range" min="0.5" max="10" step="0.5" value="2" oninput="updateCalculator()" class="w-full h-1 bg-neutral-800 rounded-lg appearance-none cursor-pointer accent-amber-500" id="conversion-slider">
+                </div>
+
+                <!-- Product Price Selectors (Luxury Ticket tiers) -->
+                <div class="space-y-3">
+                    <label class="text-xs text-neutral-400 block">Your Premium Offer Price (Avg):</label>
+                    <div class="grid grid-cols-3 gap-3">
+                        <button onclick="setProductPrice(499, this)" class="price-btn py-2 px-3 rounded-xl border border-amber-500 bg-amber-500/10 text-xs font-bold text-white transition-all">
+                            $499 <span class="block text-[8px] font-light text-neutral-400">Premium Course</span>
+                        </button>
+                        <button onclick="setProductPrice(999, this)" class="price-btn py-2 px-3 rounded-xl border border-white/5 bg-white/5 hover:border-amber-500/30 text-xs font-bold text-neutral-300 transition-all">
+                            $999 <span class="block text-[8px] font-light text-neutral-500">Elite Coaching</span>
+                        </button>
+                        <button onclick="setProductPrice(2499, this)" class="price-btn py-2 px-3 rounded-xl border border-white/5 bg-white/5 hover:border-amber-500/30 text-xs font-bold text-neutral-300 transition-all">
+                            $2499 <span class="block text-[8px] font-light text-neutral-500">VIP Done-With-You</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calculation Output Side -->
+            <div class="md:col-span-5 bg-[#1a1715] p-6 rounded-3xl border border-white/10 text-center space-y-6">
+                <div>
+                    <span class="text-[9px] text-neutral-500 font-bold uppercase tracking-widest block">Projected Monthly Revenue</span>
+                    <span id="calc-revenue" class="text-4xl font-serif font-bold text-amber-500 glow-text">$50,000</span>
+                </div>
+
+                <div class="border-t border-white/5 pt-4">
+                    <span class="text-[9px] text-neutral-500 font-bold uppercase tracking-widest block">Est. Successful Transactions</span>
+                    <span id="calc-sales" class="text-xl font-bold text-white">100 Sales</span>
+                </div>
+
+                <button onclick="toggleModal('apply-modal')" class="w-full bg-gradient-to-r from-amber-600 to-amber-500 text-black font-extrabold text-xs py-3.5 rounded-full hover:shadow-lg hover:shadow-amber-500/20 transition-all transform active:scale-95 uppercase tracking-wider">
+                    Activate This System
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 7: SUCCESS STORIES -->
+    <section class="relative z-10 max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center space-y-3 mb-16">
+            <span class="text-[10px] font-bold tracking-[0.2em] text-amber-500 uppercase">PROVEN RESULTS</span>
+            <h3 class="text-3xl sm:text-4xl font-serif font-light text-white">Rich Queen Member Success Stories</h3>
+            <p class="text-xs text-neutral-400 max-w-md mx-auto">Hear directly from the extraordinary female entrepreneurs who have revolutionized their business operations.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Testimonial 1 -->
+            <div class="bg-luxury-card border border-white/5 p-8 rounded-3xl space-y-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center text-xl">👩‍💻</div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Helena V.</h4>
+                        <p class="text-[10px] text-neutral-500 uppercase">Founder, Luxury Cosmetics</p>
+                    </div>
+                </div>
+                <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                    "Before joining Rich Queen, I spent 12 hours a day manually replying to clients. Now, my automated funnels generate high-ticket sales even when I'm on vacation."
+                </p>
+                <div class="text-amber-500 font-bold text-xs uppercase tracking-wider">REACHED $42,000/MONTH REVENUE</div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-luxury-card border border-white/5 p-8 rounded-3xl space-y-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center text-xl">👩‍💼</div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Audrey K.</h4>
+                        <p class="text-[10px] text-neutral-500 uppercase">Creative Agency Owner</p>
+                    </div>
+                </div>
+                <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                    "The automated messaging system from Leanne AI made closing high-ticket deals effortless. Our agency's closing rate boosted by 45% in the first month alone."
+                </p>
+                <div class="text-amber-500 font-bold text-xs uppercase tracking-wider">SCALED AGENCY TO $85,000/MONTH</div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="bg-luxury-card border border-white/5 p-8 rounded-3xl space-y-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center text-xl">👑</div>
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Scarlett J.</h4>
+                        <p class="text-[10px] text-neutral-500 uppercase">E-Learning Publisher</p>
+                    </div>
+                </div>
+                <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                    "Handing over my entire business flow to this unified automation ecosystem was the best investment decision of my life. It gave me absolute time freedom."
+                </p>
+                <div class="text-amber-500 font-bold text-xs uppercase tracking-wider">AUTOMATED $120,000/MONTH REVENUE</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="relative z-10 border-t border-white/5 bg-luxury-card py-12 text-center space-y-4">
+        <div class="max-w-6xl mx-auto px-6">
+            <span class="font-serif text-lg tracking-[0.25em] font-bold uppercase text-white">RICH <span class="text-amber-500 font-light italic">QUEEN</span></span>
+            <p class="text-xs text-neutral-500 mt-4">© 2026 Rich Queen. All rights reserved.</p>
+            <p class="text-[10px] text-neutral-600">International high-end visual representation developed with Tailwind CSS & Dynamic Interactions.</p>
+        </div>
+    </footer>
+
+    <!-- APPLICATION MODAL -->
+    <div id="apply-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md hidden transition-all duration-300">
+        <div class="bg-luxury-card border border-white/10 rounded-[2.5rem] w-full max-w-lg p-8 relative glow-gold mx-4">
+            <button onclick="toggleModal('apply-modal')" class="absolute top-6 right-6 text-neutral-400 hover:text-white text-xl">✕</button>
+            
+            <div class="space-y-2 mb-6">
+                <span class="text-[9px] font-bold tracking-[0.2em] text-amber-500 uppercase">EXCLUSIVE APPLICATION</span>
+                <h4 class="text-2xl font-serif font-light text-white">Apply to Join the Program</h4>
+                <p class="text-xs text-neutral-400">Membership is highly limited to maintain exclusivity, close mentorship, and maximum results.</p>
+            </div>
+
+            <!-- Application Form -->
+            <form onsubmit="submitApplication(event)" class="space-y-4">
+                <div>
+                    <label class="text-[10px] font-bold tracking-wider text-neutral-400 uppercase block mb-1">Your Full Name</label>
+                    <input type="text" required class="w-full bg-[#1c1815] border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 transition-colors">
+                </div>
+                <div>
+                    <label class="text-[10px] font-bold tracking-wider text-neutral-400 uppercase block mb-1">Business Email Address</label>
+                    <input type="email" required class="w-full bg-[#1c1815] border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 transition-colors">
+                </div>
+                <div>
+                    <label class="text-[10px] font-bold tracking-wider text-neutral-400 uppercase block mb-1">Current Business Model</label>
+                    <select class="w-full bg-[#1c1815] border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 transition-colors">
+                        <option>E-Commerce / Luxury Online Retail</option>
+                        <option>E-Learning / Digital Courses / Education</option>
+                        <option>Creative Agency / Professional Services</option>
+                        <option>Consulting / Business Coaching</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="text-[10px] font-bold tracking-wider text-neutral-400 uppercase block mb-1">Your Dream Income Target</label>
+                    <input type="text" placeholder="e.g., $50,000 / Month" required class="w-full bg-[#1c1815] border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500 transition-colors">
+                </div>
+
+                <button type="submit" class="w-full bg-gradient-to-r from-amber-600 to-amber-500 text-black font-extrabold text-xs py-4 rounded-full hover:shadow-lg hover:shadow-amber-500/20 transition-all transform active:scale-95 uppercase tracking-wider mt-2">
+                    Submit Your Confidential Application
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MOCK VIDEO PLAYER MODAL -->
+    <div id="video-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md hidden transition-all duration-300">
+        <div class="bg-luxury-card border border-white/10 rounded-[2.5rem] w-full max-w-2xl p-6 relative glow-gold mx-4">
+            <button onclick="toggleModal('video-modal')" class="absolute top-6 right-6 text-neutral-400 hover:text-white text-xl z-10">✕</button>
+            
+            <div class="space-y-1 mb-4 text-left">
+                <span class="text-[9px] font-bold tracking-[0.2em] text-amber-500 uppercase">EXCLUSIVE PREVIEW</span>
+                <h4 class="text-xl font-serif text-white">Building Your Automated Business Empire</h4>
+            </div>
+
+            <!-- Mock Video Frame -->
+            <div class="aspect-video bg-[#0c0a09] rounded-2xl border border-white/10 flex flex-col items-center justify-center relative overflow-hidden">
+                <!-- Voice Sound Wave Simulator -->
+                <div class="flex items-end gap-1 h-12">
+                    <div class="w-1 bg-amber-500 animate-[bounce_1s_infinite_100ms]" style="height: 20px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_1.2s_infinite_200ms]" style="height: 35px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_0.8s_infinite_300ms]" style="height: 48px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_1.1s_infinite_400ms]" style="height: 15px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_0.9s_infinite_500ms]" style="height: 30px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_1.3s_infinite_600ms]" style="height: 42px;"></div>
+                    <div class="w-1 bg-amber-500 animate-[bounce_1s_infinite_700ms]" style="height: 25px;"></div>
+                </div>
+                <p class="text-xs text-neutral-400 mt-4">Simulating Rich Queen Introductory Video Playback...</p>
+                <div class="text-[10px] text-amber-500 mt-2 font-mono" id="video-timer">00:00 / 03:45</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-emerald-500 text-black font-bold text-xs px-6 py-4 rounded-2xl shadow-2xl hidden flex items-center gap-2">
+        <span>✓ Your Application Has Been Successfully Submitted! Our Team Will Contact You Within 24 Hours.</span>
+    </div>
+
+    <script>
+        // Real-Time Live Counter Simulation (Hero Section)
+        let currentIncome = 128746;
+        setInterval(() => {
+            currentIncome += Math.floor(Math.random() * 85) + 15;
+            document.getElementById('live-income').innerText = '$' + currentIncome.toLocaleString('en-US');
+        }, 3000);
+
+        // Leanne AI Engine Typing Simulator (English Copywriting Outputs)
+        const aiDatabase = {
+            'sales-page': {
+                text: "✨ SALES HOOK:\n\n\"Why 98% of world-class female entrepreneurs no longer trade time for money.\n\nStop the daily grind of manual operations. Activate the 'Freedom Funnel' system to automatically serve thousands of your premium buyers 24/7.\"",
+                tokens: 148,
+                status: "GENERATION_COMPLETE"
+            },
+            'email-sequence': {
+                text: "✉️ EMAIL TEMPLATE (Welcome Series):\n\nSubject: Welcome to True Financial Freedom...\n\n\"We don't just build businesses. We build automation systems that run while you enjoy life. Click here to sneak peek our complete blueprint...\"",
+                tokens: 182,
+                status: "GENERATION_COMPLETE"
+            },
+            'funnel-blueprint': {
+                text: "🕸️ FUNNEL MAP ARCHITECTURE:\n\n1. High-Tier Traffic (VVIP Segment FB/IG Ads)\n2. Opt-in Page (Magnetic Free Training)\n3. Leanne AI Nurturing Sequence (3 Days)\n4. Automated Booking System (VIP Application Page)\n5. High-Ticket Sales Complete.",
+                tokens: 215,
+                status: "GENERATION_COMPLETE"
+            },
+            'ad-copy': {
+                text: "✍️ INSTAGRAM HIGH-CONVERTING AD COPY:\n\n\"You deserve to enjoy the fruits of your hard work entirely, not be chained to a 24-hour operational loop.\n\nDiscover how we construct 'Freedom Funnels' to multiply your net revenue on autopilot. Click 'Learn More'.\"",
+                tokens: 135,
+                status: "GENERATION_COMPLETE"
+            }
+        };
+
+        function simulateAI(type) {
+            const terminal = document.getElementById('terminal-text');
+            const tokenCounter = document.getElementById('token-count');
+            const statusLabel = document.getElementById('ai-status');
+            
+            // Loading State
+            terminal.innerHTML = "Commanding AI Engine... Compiling premium copywriting architecture...";
+            tokenCounter.innerText = "0";
+            statusLabel.innerText = "COMPUTING_TOKENS...";
+
+            setTimeout(() => {
+                const targetData = aiDatabase[type];
+                let typedText = "";
+                let index = 0;
+                
+                // Typing effect animation
+                const typingInterval = setInterval(() => {
+                    typedText += targetData.text[index];
+                    terminal.innerHTML = typedText.replace(/\n/g, "<br>");
+                    tokenCounter.innerText = Math.floor((index / targetData.text.length) * targetData.tokens);
+                    index++;
+                    
+                    if (index >= targetData.text.length) {
+                        clearInterval(typingInterval);
+                        tokenCounter.innerText = targetData.tokens;
+                        statusLabel.innerText = targetData.status;
+                        terminal.classList.add('cursor-blink');
+                    }
+                }, 15);
+            }, 800);
+        }
+
+        // Automated Revenue Calculator State Logic
+        let currentPrice = 499;
+
+        function setProductPrice(price, element) {
+            currentPrice = price;
+            
+            // Toggle visual button styles
+            const buttons = document.querySelectorAll('.price-btn');
+            buttons.forEach(btn => {
+                btn.className = "price-btn py-2 px-3 rounded-xl border border-white/5 bg-white/5 hover:border-amber-500/30 text-xs font-bold text-neutral-300 transition-all";
+            });
+            element.className = "price-btn py-2 px-3 rounded-xl border border-amber-500 bg-amber-500/10 text-xs font-bold text-white transition-all";
+            
+            updateCalculator();
+        }
+
+        function updateCalculator() {
+            const traffic = document.getElementById('traffic-slider').value;
+            const conversion = document.getElementById('conversion-slider').value;
+            
+            // Render text feedback
+            document.getElementById('traffic-value').innerText = parseInt(traffic).toLocaleString('en-US') + " Clicks";
+            document.getElementById('conversion-value').innerText = conversion + "%";
+
+            // Project calculations
+            const salesCount = Math.floor(traffic * (conversion / 100));
+            const totalRevenue = salesCount * currentPrice;
+
+            // Update UI elements
+            document.getElementById('calc-sales').innerText = salesCount + " Successful Transactions";
+            document.getElementById('calc-revenue').innerText = "$" + totalRevenue.toLocaleString('en-US');
+        }
+
+        // Simple Modal Controls
+        function toggleModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.toggle('hidden');
+        }
+
+        // Application Submission Handler
+        function submitApplication(event) {
+            event.preventDefault();
+            toggleModal('apply-modal');
+            
+            // Trigger Toast feedback
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
